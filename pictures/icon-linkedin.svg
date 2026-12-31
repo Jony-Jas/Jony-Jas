@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<defs><linearGradient id="beach" x2="0" y2="1"><stop offset="0" stop-color="#f3e2bd"/><stop offset="1" stop-color="#ead5a8"/></linearGradient></defs>
+<rect x="1" y="1" width="46" height="46" rx="12" fill="url(#beach)" stroke="#cfae78"/>
+<g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(10.7 11) scale(.28)" stroke="#fffdf6"><path d="M20 40V84"/><path d="M19.5 17l1 0"/><path d="M46 84V40M46 60C46 33 84 32 84 62V84"/></g><g transform="translate(10 10) scale(.28)" stroke="#7d5430"><path d="M20 40V84"/><path d="M19.5 17l1 0"/><path d="M46 84V40M46 60C46 33 84 32 84 62V84"/></g></g>
+</svg>

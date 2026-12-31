@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Twitter">
+<title>Twitter</title>
+<defs><linearGradient id="beach" x2="0" y2="1"><stop offset="0" stop-color="#f3e2bd"/><stop offset="1" stop-color="#ead5a8"/></linearGradient></defs>
+<rect x="1" y="1" width="46" height="46" rx="12" fill="url(#beach)" stroke="#cfae78"/>
+<g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(10.7 11) scale(.28)" stroke="#fffdf6"><path d="M92 23 C88 27 84 29 80 29 C71 16 51 21 52 39 C36 38 23 31 14 19 C9 29 12 40 20 46 C17 46 14 45 11 43 C12 54 19 60 28 63 C25 64 22 64 19 63 C22 71 29 75 38 76 C30 82 20 84 9 83 C44 100 83 81 83 41 C87 38 91 31 92 23"/></g><g transform="translate(10 10) scale(.28)" stroke="#7d5430"><path d="M92 23 C88 27 84 29 80 29 C71 16 51 21 52 39 C36 38 23 31 14 19 C9 29 12 40 20 46 C17 46 14 45 11 43 C12 54 19 60 28 63 C25 64 22 64 19 63 C22 71 29 75 38 76 C30 82 20 84 9 83 C44 100 83 81 83 41 C87 38 91 31 92 23"/></g></g>
+</svg>

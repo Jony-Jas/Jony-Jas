@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Behance">
+<title>Behance</title>
+<defs><linearGradient id="beach" x2="0" y2="1"><stop offset="0" stop-color="#f3e2bd"/><stop offset="1" stop-color="#ead5a8"/></linearGradient></defs>
+<rect x="1" y="1" width="46" height="46" rx="12" fill="url(#beach)" stroke="#cfae78"/>
+<g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(10.7 11) scale(.28)" stroke="#fffdf6"><path d="M8 28 L8 74 L28 74 C46 74 46 51 28 50 L8 50 M28 50 C42 49 42 28 26 28 L8 28"/><path d="M56 58 L92 58 C92 36 56 36 56 58 C56 80 84 82 91 68"/><path d="M62 28 L86 28"/></g><g transform="translate(10 10) scale(.28)" stroke="#7d5430"><path d="M8 28 L8 74 L28 74 C46 74 46 51 28 50 L8 50 M28 50 C42 49 42 28 26 28 L8 28"/><path d="M56 58 L92 58 C92 36 56 36 56 58 C56 80 84 82 91 68"/><path d="M62 28 L86 28"/></g></g>
+</svg>

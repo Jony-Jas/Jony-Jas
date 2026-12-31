@@ -1,0 +1,32 @@
+# Redraws the pictures in README.md once a day, and whenever profile.json changes.
+# It needs no secrets: GitHub gives every run a token of its own.
+name: Count the numbers
+
+on:
+  schedule:
+    - cron: '37 18 * * *' # shortly after midnight in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [profile.json, 'stats/*.mjs', 'stats/art.json', 'stats/lettering.json', '.github/workflows/numbers.yml']
+
+permissions:
+  contents: write
+
+concurrency: numbers
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: node stats/update.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save what changed
+        run: |
+          git add README.md pictures stats/read.json
+          if git diff --cached --quiet; then echo "Nothing new today."; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Count the numbers'
+          git push

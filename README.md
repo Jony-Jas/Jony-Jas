@@ -1,122 +1,38 @@
-<h1><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">Hi, I’m <a href="https://jonyjas.com/">Jony Jas</a></h1>
- 
- <a href="https://jonyjas.com/" target="_blank">
-  <img align="left" alt="Jony's Website" width="40px" src="https://user-images.githubusercontent.com/74784363/143541601-3ab9695a-100a-4ad7-8d21-43cd1e4af7c7.png" />
-</a>
- <a href="https://www.instagram.com/_jony.j/" target="_blank">
-  <img align="left" alt="Jony's Instagram" width="40px" src="https://img.icons8.com/external-justicon-lineal-color-justicon/64/000000/external-instagram-social-media-justicon-lineal-color-justicon.png" />
-</a>
-<a href="https://www.linkedin.com/in/jony-jas/">
-  <img align="left" alt="Jony's Linkedin" width="40px" src="https://img.icons8.com/external-justicon-lineal-color-justicon/64/000000/external-linkedin-social-media-justicon-lineal-color-justicon.png" />
-</a>
-<a href="https://twitter.com/_jonyj">
-  <img align="left" alt="Jony's Twitter" width="40px" src="https://img.icons8.com/external-justicon-lineal-color-justicon/64/000000/external-twitter-social-media-justicon-lineal-color-justicon.png" />
-</a>
-<a href="https://behance.net/jonyjas">
-  <img align="left" alt="Jony's Behance" width="40px" src="https://user-images.githubusercontent.com/74784363/132524230-02a2f8e4-dccb-444f-9a96-1e8ed52b08c6.png"/>
-</a>
-<a href="https://open.spotify.com/user/31cl7trdf4lx6z452vxh3xcyyoga">
-  <img align="left" alt="Jony's Spotify" width="40px" src="https://user-images.githubusercontent.com/74784363/132524968-f8d6f1d7-ff49-4ecb-bc15-1c681d63bcce.png" />
-</a>                                                                              
-</br>
-</br>
-</br>
+<a href="https://www.jonyjas.com"><img src="pictures/cover.webp" width="100%" alt="Hello, I’m Jony Jas, written in the sand by the sea, with a portrait and a small red crab next to it"></a>
 
-- 🔨 Languages and Tools:
+**Software engineer. I build scalable backend systems for the big waves, and calm web interfaces on top.**
 
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/93e7f0c2-91e8-4ad4-85ba-6a908f241426"></code>&emsp;
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/12f9d83c-7568-4519-9a33-aaa17f8ddcbf"></code>&emsp;
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/35c65754-e3de-48c6-ba57-506543d72f09"></code>&emsp;
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/ab954eac-c3ae-433c-b686-303b7c285542"></code>&emsp;
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/3188704e-9350-4e24-80fb-b37fc64abf9a"></code>&emsp;
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/5937843a-cf31-40bf-b002-b5b2fc9ca757"></code>&emsp;
-<code><img height="40" src="https://user-images.githubusercontent.com/74784363/122376096-77a58880-cf81-11eb-908b-d0f76b4bee8f.png"></code>&emsp;
-<code><img height="35" src="https://github.com/Jony-Jas/Jony-Jas/assets/74784363/be9b29a5-3fd0-4867-a7f5-3c109c93ea1d"></code>&emsp;
+<!-- links: written by stats/update.mjs -->
+<p align="left">
+<a href="https://www.jonyjas.com"><img src="pictures/icon-globe.svg" width="44" alt="Website"></a>
+<a href="https://www.linkedin.com/in/jony-jas"><img src="pictures/icon-linkedin.svg" width="44" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/_jony.j"><img src="pictures/icon-instagram.svg" width="44" alt="Instagram"></a>
+<a href="https://x.com/_jonyj"><img src="pictures/icon-twitter.svg" width="44" alt="Twitter"></a>
+<a href="https://behance.net/jonyjas"><img src="pictures/icon-behance.svg" width="44" alt="Behance"></a>
+<a href="https://open.spotify.com/user/31cl7trdf4lx6z452vxh3xcyyoga"><img src="pictures/icon-spotify.svg" width="44" alt="Spotify"></a>
+</p>
+<!-- end of links -->
 
-<img align="right" alt="GIF" src="https://user-images.githubusercontent.com/74784363/122709490-01a06a80-d27c-11eb-855c-025bdf07008a.jpg" width="320" height="320" />
-<br>
+### Things I built
 
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C379%20hrs%2039%20mins-blue?style=flat)
+<!-- projects: written by stats/update.mjs -->
+<p align="center">
+<a href="https://github.com/Jony-Jas/flowops"><img src="pictures/project-flowops.svg" width="415" alt="FlowOps. Runs automated workflows across six Spring Boot services that talk over Kafka and gRPC. Every task is a plugin."></a>
+<a href="https://github.com/Jony-Jas/gopherKV"><img src="pictures/project-gopherkv.svg" width="415" alt="GopherKV. A small Redis of my own: one epoll loop, the real Redis protocol, expiring keys and LRU eviction."></a>
+<a href="https://github.com/Jony-Jas/tremorkey"><img src="pictures/project-tremorkey.svg" width="415" alt="tremorkey. For a MacBook with a dead space bar: it feels the tap through the motion sensors and types the space for you."></a>
+<a href="https://www.npmjs.com/package/ng-rating-pro"><img src="pictures/project-ngratingpro.svg" width="415" alt="ngRatingPro. A rating component for Angular, published on npm. It does half stars and takes your own icons."></a>
+</p>
+<!-- end of projects -->
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-23%20hrs%2025%20mins-blue?style=flat)
+### How I work
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.13%20million%20lines%20of%20code-blue?style=flat)
+<!-- numbers: written by stats/update.mjs -->
+<p align="center">
+<img src="pictures/day.svg" width="415" alt="Commits by hour of the day: most at noon, 117 of 788. Morning 150, afternoon 345, evening 285, night 8.">
+<img src="pictures/week.svg" width="415" alt="Commits by weekday: Monday 115, Tuesday 92, Wednesday 78, Thursday 114, Friday 107, Saturday 147, Sunday 135.">
+<img src="pictures/year.svg" width="415" alt="Days on which I wrote each language in the last 12 months: Go 21, JavaScript 5, CSS 4, Shell 2, HTML 2.">
+<img src="pictures/so-far.svg" width="415" alt="So far: 788 public commits, 258 days with commits, 118 public repositories, 328 contributions in 12 months.">
+</p>
+<!-- end of numbers -->
 
-**🐱 My GitHub Data** 
-
-> 📦 511.6 kB Used in GitHub's Storage 
- > 
-> 🏆 297 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 116 Public Repositories 
- > 
-> 🔑 10 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                180 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-🌆 Daytime                426 commits         ███████████░░░░░░░░░░░░░░   42.47 % 
-🌃 Evening                388 commits         ██████████░░░░░░░░░░░░░░░   38.68 % 
-🌙 Night                  9 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   130 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
-Tuesday                  107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-Wednesday                99 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
-Thursday                 162 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-Friday                   158 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
-Saturday                 180 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-Sunday                   167 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               49 repos            ███████████░░░░░░░░░░░░░░   44.95 % 
-TypeScript               14 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Java                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
-Go                       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
-Jupyter Notebook         2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-```
-
-
-
-
- Last Updated on 31/10/2026 22:35:28 UTC
-<!--END_SECTION:waka-->
-
-<!----
-- 📈 My GitHub Stats:
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Jony-Jas&show_icons=true&theme=gotham" alt="Jony-Jas" />
---->
-<br>
-<h2><em>"𝘗𝘳𝘰𝘨𝘳𝘢𝘮 𝘤𝘰𝘥𝘦𝘴 𝘢𝘳𝘦 𝘭𝘪𝘬𝘦 𝘵𝘩𝘦 𝘭𝘪𝘧𝘦 𝘴𝘵𝘰𝘳𝘺 𝘰𝘧 𝘴𝘰𝘧𝘵𝘸𝘢𝘳𝘦, 𝘢𝘯𝘥 𝘵𝘩𝘦 𝘰𝘯𝘦𝘴 𝘸𝘩𝘰 𝘸𝘳𝘪𝘵𝘦 𝘵𝘩𝘪𝘴 𝘴𝘵𝘰𝘳𝘺 𝘢𝘳𝘦 𝘱𝘳𝘰𝘨𝘳𝘢𝘮𝘮𝘦𝘳𝘴"<h3 align="right"> - 𝘑𝘰𝘯𝘺 𝘑𝘢𝘴</h3></em></h2> 
+> Program codes are like the life story of software, and the ones who write this story are programmers.

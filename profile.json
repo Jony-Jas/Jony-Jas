@@ -1,0 +1,40 @@
+{
+  "links": [
+    { "icon": "globe", "label": "Website", "url": "https://www.jonyjas.com" },
+    { "icon": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/jony-jas" },
+    { "icon": "instagram", "label": "Instagram", "url": "https://www.instagram.com/_jony.j" },
+    { "icon": "twitter", "label": "Twitter", "url": "https://x.com/_jonyj" },
+    { "icon": "behance", "label": "Behance", "url": "https://behance.net/jonyjas" },
+    { "icon": "spotify", "label": "Spotify", "url": "https://open.spotify.com/user/31cl7trdf4lx6z452vxh3xcyyoga" }
+  ],
+  "projects": [
+    {
+      "title": "FlowOps",
+      "text": "Runs automated workflows across six Spring Boot services that talk over Kafka and gRPC. Every task is a plugin.",
+      "tags": ["Java", "Spring Boot", "Kafka", "Redis"],
+      "url": "https://github.com/Jony-Jas/flowops",
+      "board": "sunset"
+    },
+    {
+      "title": "GopherKV",
+      "text": "A small Redis of my own: one epoll loop, the real Redis protocol, expiring keys and LRU eviction.",
+      "tags": ["Go", "epoll", "Redis protocol"],
+      "url": "https://github.com/Jony-Jas/gopherKV",
+      "board": "wave"
+    },
+    {
+      "title": "tremorkey",
+      "text": "For a MacBook with a dead space bar: it feels the tap through the motion sensors and types the space for you.",
+      "tags": ["Swift", "macOS", "Motion sensors"],
+      "url": "https://github.com/Jony-Jas/tremorkey",
+      "board": "classic"
+    },
+    {
+      "title": "ngRatingPro",
+      "text": "A rating component for Angular, published on npm. It does half stars and takes your own icons.",
+      "tags": ["Angular", "TypeScript", "npm"],
+      "url": "https://www.npmjs.com/package/ng-rating-pro",
+      "board": "palm"
+    }
+  ]
+}
