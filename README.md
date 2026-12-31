@@ -28,10 +28,10 @@
 
 <!-- numbers: written by stats/update.mjs -->
 <p align="center">
-<img src="pictures/day.svg" width="415" alt="Commits by hour of the day: most at noon, 117 of 788. Morning 150, afternoon 345, evening 285, night 8.">
-<img src="pictures/week.svg" width="415" alt="Commits by weekday: Monday 115, Tuesday 92, Wednesday 78, Thursday 114, Friday 107, Saturday 147, Sunday 135.">
+<img src="pictures/day.svg" width="415" alt="Commits by hour of the day: most at noon, 117 of 789. Morning 150, afternoon 346, evening 285, night 8.">
+<img src="pictures/week.svg" width="415" alt="Commits by weekday: Monday 115, Tuesday 92, Wednesday 78, Thursday 115, Friday 107, Saturday 147, Sunday 135.">
 <img src="pictures/year.svg" width="415" alt="Days on which I wrote each language in the last 12 months: Go 21, JavaScript 5, CSS 4, Shell 2, HTML 2.">
-<img src="pictures/so-far.svg" width="415" alt="So far: 788 public commits, 258 days with commits, 118 public repositories, 328 contributions in 12 months.">
+<img src="pictures/so-far.svg" width="415" alt="So far: 789 public commits, 258 days with commits, 118 public repositories, 329 contributions in 12 months.">
 </p>
 <!-- end of numbers -->
 
